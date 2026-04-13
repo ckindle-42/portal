@@ -41,7 +41,7 @@ generation = [
     "pillow>=10.3.0",
 ]
 redis = [
-    "redis>=5.0.0",
+    "redis>=7.4.0",
 ]
 mcp = [
     "scrapling>=0.2",
@@ -60,7 +60,7 @@ all = [
     "aiohttp>=3.9.0",
     "faster-whisper>=1.0.0",
     "pillow>=10.3.0",
-    "redis>=5.0.0",
+    "redis>=7.4.0",
     "scrapling>=0.2",
     "playwright>=1.40.0",
     "curl-cffi>=0.6.0",
